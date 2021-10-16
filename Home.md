@@ -1,5 +1,5 @@
 # Manual
-[For now, here](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Manual)
+[For now, this link only](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Manual)
 
 # How to run locally for development
 
@@ -23,11 +23,18 @@ Especially for developers.
 * language server 
 * robot syntax highlighting 
 * authentication & authorization 
-* authorizing with external Git services
-* SimpleGit 
+* authorizing with external git services
+* Simple Git 
 * concept design 
 * deployment 
 * testing
+
+### Definition of done
+- Feature is implemented
+- Features are tested and tests are passed 
+- Documentation is updated to match the state of the application
+- Code is reviewed: at least 1 person have accepted changes in the pull request
+- The feature works in production environment
 
 # Troubleshooting
 [Known issues and fixes](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Known-issues)
