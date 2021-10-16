@@ -2,7 +2,7 @@
 
 ## Getting started
 
-1. [First-time setup, local](https://github.com/Ohtu-project-Eficode/Amandus/wiki/First-time-setup). After this step, the application can be started just by running `sudo docker-compose up` in the root directory.
+1. [First-time setup (local)](https://github.com/Ohtu-project-Eficode/Amandus/wiki/First-time-setup). After this step, the application can be started just by running `sudo docker-compose up` in the root directory.
 2. [Setting up a Github, Bitbucket, Gitlab application](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Setting-up-a-Github,-BitBucket,-Gitlab-application). Connecting to a version platform for online repository goodness.
 
 # Other relevant information
