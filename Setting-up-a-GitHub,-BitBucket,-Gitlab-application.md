@@ -4,11 +4,12 @@ The application has a feature to fetch user details and an authorization tokens 
 
 1. Navigate to your personal or organization settings and find the `developer settings` to register a new application.
 
-[[/documentation/imgs/create_app.PNG]]
+![Creating an application](imgs/create_app.PNG)
+![Creating an application](documentation/imgs/create_app.PNG)
 
 2. Fill in the details. The `callback url` is the most important part here and we set it to `http://135.181.89.96:4000/auth/github/callback` because our application is running at `http://135.181.89.96:4000/`
 
-![Registering the application](./imgs/register_app.PNG)
+![Registering the application](documentation/imgs/register_app.PNG)
 
 3. Once you create the application, you are redirected to the configuration page. Here you need to create a client secret and also copy your client id.
 
