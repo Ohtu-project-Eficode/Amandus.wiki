@@ -16,7 +16,15 @@ Especially for developers.
 
 [Database](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Database) - information on accessing the local database and migrations.
 
-[Summary with future considerations](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Summary) - language server, robot syntax highlighting, authentication & authorization, authorizing with external Git services, SimpleGit, concept design, deployment, testing
+[Summary with future considerations](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Summary): 
+* language server 
+* robot syntax highlighting 
+* authentication & authorization 
+* authorizing with external Git services
+* SimpleGit 
+* concept design 
+* deployment 
+* testing
 
 # Troubleshooting
 [Known issues and fixes](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Known-issues)
