@@ -1,3 +1,5 @@
+## First time setup
+
 1. Setup `docker`, `docker-compose` and `yarn`, if not already installed.
 2. Clone the repository
 1. Create the `.env` file in `/backend` with the proper values (see `backend/.env.dist`)
