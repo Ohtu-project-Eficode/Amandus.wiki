@@ -1,3 +1,5 @@
+# Frontend documentation
+
 ## Starting frontend without backend
 
 1. Go to `frontend` folder
