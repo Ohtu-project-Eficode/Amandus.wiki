@@ -1,12 +1,10 @@
 # Frontend documentation
 
-## Starting frontend without backend
+### Starting frontend without backend
 
 1. Go to `frontend` folder
 2. Run `yarn` to install depencies
 3. Run `yarn start` and the application should launch to `localhost:3000`
-
-***
 
 ## Testing
 Amandus' frontend contains few unit tests and end to end tests which are made with cypress.
@@ -21,9 +19,8 @@ Amandus' frontend contains few unit tests and end to end tests which are made wi
 2. Go to `frontend` folder with new terminal
 3. Run `yarn cypress:open` to launch cypress
 
-***
 
-### Technologies used
+## Technologies used
 
 * Typescript
 
