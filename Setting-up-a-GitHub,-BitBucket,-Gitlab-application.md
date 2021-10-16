@@ -1,10 +1,10 @@
-# GitHub Application
+# GitHub
 
 The application has a feature to fetch user details and an authorization tokens from Github, GitLab and BitBucket. This requires settings up corresponding applications and configuring them correctly. The procedures are as follows:
 
 1. Navigate to your personal or organization settings and find the `developer settings` to register a new application.
 
-![First step](./imgs/create_app.PNG)
+[[/documentation/imgs/create_app.PNG]]
 
 2. Fill in the details. The `callback url` is the most important part here and we set it to `http://135.181.89.96:4000/auth/github/callback` because our application is running at `http://135.181.89.96:4000/`
 
@@ -21,11 +21,17 @@ The application has a feature to fetch user details and an authorization tokens 
 5. The application has environment values `GH_CLIENT_ID`, `GH_CLIENT_SECRET` & `GH_CB_URL`. These are the client id, client secret and callback url from your newly created app. The [backend documentation](backend.md) has more information regarding the environment values required.
 
 
-# BitBucket Application
+***
+
+
+# BitBucket
 TBA
 
 
-# GitLab Application
+***
+
+
+# GitLab
 
 1. Head over to GitLab and navigate to the settings. GitLab application can be created by using group or personal account.
 
