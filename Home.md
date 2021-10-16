@@ -1,3 +1,7 @@
+# Manual
+* a point
+* a second point
+
 # How to run locally for development
 
 ### Getting started
