@@ -1,6 +1,5 @@
 # Manual
-* a point
-* a second point
+[For now, here](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Manual)
 
 # How to run locally for development
 
