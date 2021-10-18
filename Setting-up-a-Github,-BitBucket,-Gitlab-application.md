@@ -4,8 +4,8 @@ The application has a feature to fetch user details and an authorization tokens 
 
 1. Navigate to your personal or organization settings and find the `developer settings` to register a new application.
 
-![Creating an application](documentation/imgs/create_app.PNG)
-![aaa](documentation/imgs/create_app.PNG)
+[Creating an application](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/create_app.PNG)
+[aaa](documentation/imgs/create_app.PNG)
 
 2. Fill in the details. The `callback url` is the most important part here and we set it to `http://135.181.89.96:4000/auth/github/callback` because our application is running at `http://135.181.89.96:4000/`
 
