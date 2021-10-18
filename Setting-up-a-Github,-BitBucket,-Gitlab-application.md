@@ -22,7 +22,7 @@ For local dev, use these values instead:
 
 ![Configuration after creating](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/configuration_after_creating.PNG)
 
-5. The application has environment values `GH_CLIENT_ID`, `GH_CLIENT_SECRET` & `GH_CB_URL`. These are the client id, client secret and callback url from your newly created app. The [backend documentation](backend.md) has more information regarding the environment values required.
+5. The application has environment values `GH_CLIENT_ID`, `GH_CLIENT_SECRET` & `GH_CB_URL`. These are the client id, client secret and callback url from your newly created app. The [backend documentation](backend.md) has more information regarding the environment values.
 
 
 # BitBucket
