@@ -6,13 +6,17 @@ The application has a feature to fetch user details and an authorization tokens 
 
 ![Creating an application](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/create_app.PNG)
 
-2. Fill in the details. The `callback url` is the most important part here and we set it to `http://135.181.89.96:4000/auth/github/callback` because our application is running at `http://135.181.89.96:4000/`
+2. Fill in the details like in the picture below. You may name your OAuth application however you wish. The `callback url` is the most important part here and we set it to `http://65.21.107.16:4000/auth/github/callback` because our application is running at `http://65.21.107.16:4000/`
 
-![Registering the application](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/register_app.PNG)
+![Configuring the oauth application](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/oauth_form_server_gh.png)
+
+* For local dev, use these values instead
+![Configuring the oauth application for local dev](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/oauth_form_localdev_gh.png)
+
 
 3. Once you create the application, you are redirected to the configuration page. Here you need to create a client secret and also copy your client id.
 
-![Setting up details](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/setup_details.PNG)
+![Setting up details](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/client_details.PNG)
 
 4. Now you're done. You can also access the settings after creation by navigating to `Installed Github apps`
 
