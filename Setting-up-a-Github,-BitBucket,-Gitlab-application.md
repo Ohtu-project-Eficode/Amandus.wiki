@@ -10,7 +10,7 @@ The application has a feature to fetch user details and an authorization tokens 
 
 ![Configuring the oauth application](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/oauth_form_server_gh.png)
 
-* For local dev, use these values instead
+For local dev, use these values instead:
 ![Configuring the oauth application for local dev](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/oauth_form_localdev_gh.png)
 
 
