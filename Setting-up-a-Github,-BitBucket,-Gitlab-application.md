@@ -22,14 +22,8 @@ The application has a feature to fetch user details and an authorization tokens 
 5. The application has environment values `GH_CLIENT_ID`, `GH_CLIENT_SECRET` & `GH_CB_URL`. These are the client id, client secret and callback url from your newly created app. The [backend documentation](backend.md) has more information regarding the environment values required.
 
 
-***
-
-
 # BitBucket
 TBA
-
-
-***
 
 
 # Gitlab
