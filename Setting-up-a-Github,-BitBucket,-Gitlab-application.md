@@ -16,7 +16,7 @@ The application has a feature to fetch user details and an authorization tokens 
 
 3. Once you create the application, you are redirected to the configuration page. Here you need to create a client secret and also copy your client id.
 
-![Setting up details](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/client_details.PNG)
+![Setting up details](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/setup_details.PNG)
 
 4. Now you're done. You can also access the settings after creation by navigating to `Installed Github apps`
 
