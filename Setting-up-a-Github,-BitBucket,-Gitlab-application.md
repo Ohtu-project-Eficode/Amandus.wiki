@@ -14,7 +14,7 @@ For local dev, use these values instead:
 ![Configuring the oauth application for local dev](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/oauth_form_localdev_gh.png)
 
 
-3. Once you create the application, you are redirected to the configuration page. Here you need to create a client secret and also copy your client id, which will both be added to your `.env` file.
+3. Once you create the application, you are redirected to the configuration page. Here you need to create a client secret and also copy your client id, which will both be used in your `.env` file.
 
 ![Setting up details](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/client_details_gh.png)
 
