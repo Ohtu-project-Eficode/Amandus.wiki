@@ -1,4 +1,4 @@
-## General instructions:
+## General instructions
 
 Amandus is meant for fast and easy editing tool. User must have user account and must be logged in.
 Navigation happens through navigation bar and Amandus also guides user to intended use of software. Navigation bar has buttons for registration, login, editing and home. User can choose preferred visual appearance between light mode and dark mode by using a switch in right corner of the navigation bar.
