@@ -27,4 +27,4 @@
 
 Below is the described database structure
 
-![Database](./imgs/Amandus%20DB.png)
+![Database](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/Amandus%20DB.png)
