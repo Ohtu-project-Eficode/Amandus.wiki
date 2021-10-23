@@ -10,7 +10,7 @@
   - These values can be edited with the `userdata/userdata.env` but make sure to change dev scripts in `backend/package.json` as well if you wish to do that
 
 - while in database \d shows tables etc.
-- to destroy volume: docker-compose down --volumes
+- to destroy volume: `docker-compose down --volumes`
 
 ### Migrations
 - Make sure you have the development `docker-compose` running while attempting these commands
