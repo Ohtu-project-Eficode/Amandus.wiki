@@ -41,3 +41,4 @@ Especially for developers.
 
 # Future features
 * notifications (?)
+* conditional rendering on welcome page buttons (?)
