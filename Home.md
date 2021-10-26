@@ -39,5 +39,5 @@ Especially for developers.
 # Troubleshooting
 [Known issues and fixes](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Known-issues)
 
-# Future goodness
-* notifications?
+# Future features
+* notifications (?)
