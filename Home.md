@@ -42,3 +42,4 @@ Especially for developers.
 # Future features
 * notifications (?)
 * conditional rendering on welcome page buttons (?)
+* highlight robot files on file tree in edit view
