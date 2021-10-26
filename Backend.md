@@ -37,8 +37,7 @@
    1. `sudo docker-compose -f docker-compose.test.yml build`
    2. `sudo docker-compose -f docker-compose.test.yml up`
 2. Go to `backend/` folder
-3. Run `yarn test:setup` to run migrations
-4. Run `yarn test` to run tests
+3. Run `yarn test` to run tests
    1. This can be repeated as many times you wish
 
 #### Using own database:
