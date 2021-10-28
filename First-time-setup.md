@@ -3,7 +3,7 @@
 1. Setup `docker`, `docker-compose` and `yarn`, if not already installed.
 2. Clone the repository
 1. Create the `.env` file in `/backend` with the proper values (see `backend/.env.dist`)
-     * Check [Backend documentation](/documentation/backend.md) for more details on environment values
+     * See [Backend documentation](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend) for more details on environment values
 2. Install backend and frontend node modules
     1. `cd backend/ && yarn`
     2. `cd frontend/ && yarn`
