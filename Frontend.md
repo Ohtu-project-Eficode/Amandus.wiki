@@ -15,8 +15,8 @@ Amandus' frontend contains few unit tests and end to end tests which are made wi
 3. Run `yarn test`
 
 ### How to run end to end tests
-1. Start the application in development mode with [Readme instructions](https://github.com/ohtuprojekti-eficode/Amandus#how-to-run-locally-for-development) in the background
-2. Go to `frontend` folder with new terminal
+1. Start the application in development mode using `sudo docker-compose up`. Do not end this process.
+2. Go to `frontend` folder with a new terminal
 3. Run `yarn cypress:open` to launch cypress
 
 
