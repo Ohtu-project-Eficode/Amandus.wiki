@@ -115,7 +115,7 @@ Future concept design work could revolve around thinking about usability and int
 
 GitHub Actions runs all the testing and deployment. This repository has a `staging` branch and `master` acts as a production branch. Our server runs two `docker-compose` files, one for staging and one for production. GitHub Actions builds and deploys the staging version when `staging` branch is updated. The image is tagged as `application-latest`. When the `master` branch is updated, an image tagged as `application-production` is pushed. Our Docker Hub repository is [here](https://hub.docker.com/repository/docker/ohtuprojekti/wevc).
 
-The two `docker-compose` files in our server are set to track these images with [Docker watchtower](https://github.com/containrrr/watchtower). The watchtower interval is set to 15 minutes because an unregistered docker user has a limit of 100 pulls per 6 hours. Further information regarding on what is required to setup our application can be found in the [general documentation](general.md)
+The two `docker-compose` files in our server are set to track these images with [Docker watchtower](https://github.com/containrrr/watchtower). The watchtower interval is set to 15 minutes because an unregistered docker user has a limit of 100 pulls per 6 hours. Further information regarding on what is required to setup our application can be found in [here](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Setting-up-a-Github,-BitBucket,-Gitlab-application).
 
 
 ### Future considerations
