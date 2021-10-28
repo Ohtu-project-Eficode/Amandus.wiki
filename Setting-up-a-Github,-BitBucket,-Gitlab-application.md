@@ -44,4 +44,4 @@ TBA
 
 ![Gitlab configurations](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/gitlab_configurations.png)
 
-4. These are environment values for `GL_CLIENT_ID`, `GL_CLIENT_SECRET` and `GL_CALLBACK_URL`. Please refer to [backend documentation](backend.md) how to set them up.
+4. These are environment values for `GL_CLIENT_ID`, `GL_CLIENT_SECRET` and `GL_CALLBACK_URL`. Please refer to [backend documentation](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend) how to set them up.
