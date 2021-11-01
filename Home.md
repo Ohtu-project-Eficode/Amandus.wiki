@@ -43,3 +43,4 @@ Especially for developers.
 * notifications (?)
 * conditional rendering on welcome page buttons (?)
 * highlight robot files on file tree in edit view
+* "Discard changes" functionality
