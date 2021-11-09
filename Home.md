@@ -19,6 +19,8 @@ Especially for developers.
 
 [Database](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Database) - information on accessing the local database and migrations.
 
+[For devs](https://github.com/Ohtu-project-Eficode/Amandus/wiki/For-devs)
+
 [Summary with future considerations](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Summary): 
 * language server 
 * robot syntax highlighting 
@@ -35,12 +37,3 @@ Especially for developers.
 - Documentation is updated to match the state of the application
 - Code is reviewed: at least 1 person have accepted changes in the pull request
 - The feature works in production environment
-
-# Troubleshooting
-[Known issues and fixes](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Known-issues)
-
-# Future features
-* notifications (?)
-* conditional rendering on welcome page buttons (?)
-* highlight robot files on file tree in edit view
-* "Discard changes" functionality
