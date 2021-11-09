@@ -19,7 +19,7 @@ Especially for developers.
 
 [Database](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Database) - information on accessing the local database and migrations.
 
-[For devs](https://github.com/Ohtu-project-Eficode/Amandus/wiki/For-devs)
+[Future features and Troubleshooting](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Future-features-and-Troubleshooting)
 
 [Summary with future considerations](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Summary): 
 * language server 
