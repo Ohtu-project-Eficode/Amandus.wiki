@@ -15,7 +15,9 @@ Amandus' frontend contains few unit tests and end to end tests which are made wi
 3. Run `yarn test`
 
 ### How to run end to end tests
-1. Start the application in development mode using `sudo docker-compose up`. Do not end this process.
+For all the e2e tests (including those with mocks) to pass, apps' backend needs to be in e2e testing environment (NODE_ENV=e2etest). This enables mocks so that there's no interaction with external services (e.g Github API).
+
+1. Start the application in e2e-testing mode using `sudo docker-compose -f docker-compose.e2etest.yml up`. Do not end this process.
 2. Go to `frontend` folder with a new terminal
 3. Run `yarn cypress:open` to launch cypress
 
