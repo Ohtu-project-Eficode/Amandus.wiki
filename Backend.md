@@ -51,6 +51,9 @@ Common errors:
 Delete test postgres volumes if something doesn't seem to work:
 
 1. `sudo docker-compose -f docker-compose.test.yml down --volumes`
+2. Re-run `up` command with the `--force-recreate` flag
+ 
+   `sudo docker-compose  -f docker-compose.test.yml up --force-recreate`
 
 ## Technologies used
 
