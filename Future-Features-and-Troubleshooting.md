@@ -1,6 +1,7 @@
 # Future features
 * notifications
-* conditional rendering on welcome page buttons
+* conditional rendering on welcome page after registering
+* when user intentionally cancels connecting vc service, offer better error handling: redirect to connections
 * highlight robot files on file tree in edit view
 * utilize [uuid](https://yarnpkg.com/package/uuid) or similar id generator for user id instead of incremental integer value
 * user deletion authentication
