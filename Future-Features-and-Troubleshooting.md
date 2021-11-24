@@ -1,5 +1,4 @@
 # Future features
-* notifications
 * conditional rendering on welcome page after registering
 * when user intentionally cancels connecting vc service, offer better error handling: redirect to connections
 * highlight robot files on file tree in edit view
