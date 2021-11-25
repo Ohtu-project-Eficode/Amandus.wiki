@@ -6,6 +6,6 @@
 * user deletion authentication
 * enable user to disconnect from connected vc service
 * enable user to connect multiple accounts of one vc service
-
+* "log out from all devices" (logout invalidates access- and refresh tokens issued by Amandus)
 # Troubleshooting
 [Known issues and fixes](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Known-issues)
