@@ -1,5 +1,5 @@
 # Future features
-*  **"are you sure" prompt for user when pressing disconnect all vc services**
+*  **"are you sure" prompt for user when pressing button for disconnect all vc services**
 * conditional rendering on welcome page after registering
 * when user intentionally cancels connecting vc service, offer better error handling: redirect to connections
 * highlight robot files on file tree in edit view
