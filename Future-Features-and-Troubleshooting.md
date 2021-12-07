@@ -1,5 +1,4 @@
 # Future featureshttps://github.com/Ohtu-project-Eficode/Amandus/wiki/_new
-*  **"are you sure" prompt for user when pressing button to disconnect all vc services**
 * conditional rendering on welcome page after registering
 * when user intentionally cancels connecting vc service, offer better error handling: redirect to connections
 * highlight robot files on file tree in edit view
