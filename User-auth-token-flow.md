@@ -1,5 +1,5 @@
 Amandus uses refresh token based authentication, where a refresh token is used after access token gets expired, to get a new pair of tokens. The reason behind all of this is:
-* if token was to last forever, user deletion from database would not invalidate user's token
+* if token was to last forever, user deletion from the database would not invalidate user's token
    * if a database query to check user would be done with every request made, it might slow down the app (if it ever had many users)
 * if we used expiring tokens without refreshing them, user would have to log in every time token expires
 * etc
