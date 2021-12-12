@@ -1,6 +1,6 @@
 ## Amandus language server
 
-Amandus uses [language servers](https://microsoft.github.io/language-server-protocol/) to provide features like auto complete, go to definition, and documentation on hover. In short, a language client connected to the editor sends its contents to be analyzed in the backend by the language server. The server then provides the aforementioned features depending on the content. A websocket is used in the connection between the client and the server.
+Amandus uses [language servers](https://microsoft.github.io/language-server-protocol/) to provide features like auto complete, go to definition, and documentation on hover. In short, a language client connected to the editor sends its contents to be analyzed in the backend by the language server. The server then responds, providing the aforementioned features depending on the content. A websocket is used in the connection between the client and the server.
 
 Currently Amandus is configured with a [language server for robot framework by Robocorp](https://github.com/robocorp/robotframework-lsp), however adding support to additional languages is possible. [Amandus language server repository](https://github.com/Ohtu-project-Eficode/robot-language-server) is configured with [jsonrpc-ws-proxy](https://github.com/wylieconlon/jsonrpc-ws-proxy) to serve as a proxy for any number of language servers. Every supported language needs its own language server.
 
