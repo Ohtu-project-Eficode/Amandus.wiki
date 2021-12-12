@@ -11,6 +11,6 @@ To add support for a new language, you should
 
 By default Amandus will start the language server to port `5555`.
 
-## Notes
+## react-app-rewired
 
 Since the [language client](https://www.npmjs.com/package/@codingame/monaco-languageclient) used by Amandus contains some dependencies that are not supported when run in a browser environment, additional configuration for webpack is required. This is handled by [react-app-rewired](https://www.npmjs.com/package/react-app-rewired) that allows modifying the webpack configurations without ejecting the create-react-app project. The configuration file can be found [here](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/frontend/config-overrides.js).
