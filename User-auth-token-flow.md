@@ -12,7 +12,7 @@ Tokens are JWTs containing user's id and username. Access token is set to expire
 ## Future considerations
 ### Refresh token invoking
 
-Currently refresh token gets useless after 7 days after it's creation, but never under any other circumstances. This might be a security risk if the token gets in the wrong hands. Invoking the tokens could happen when:
+Currently refresh token gets useless 7 days after it's creation, but never under any other circumstances. This might be a security risk if the token gets in the wrong hands. Invoking the tokens could happen when:
 * a new accessToken/refreshToken pair is generated
 * an additional feature "log out from all devices" is used
 * password is changed
