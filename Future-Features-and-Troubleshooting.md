@@ -8,6 +8,7 @@
 * enable user to connect multiple accounts of one vc service
 * "log out from all devices" (logout invalidates access- and refresh tokens issued by Amandus)
 * optimise for mobile devices
+* create new file & delete existing file
 
 
 # Troubleshooting
