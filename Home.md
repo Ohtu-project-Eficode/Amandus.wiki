@@ -6,8 +6,10 @@
 # How to run locally for development
 
 ### Getting started
-1. [First-time setup (local)](https://github.com/Ohtu-project-Eficode/Amandus/wiki/First-time-setup). After this step, the application can be started just by running `sudo docker-compose up` in the root directory.
-2. [Setting up a Github, Bitbucket, Gitlab application](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Setting-up-a-Github,-BitBucket,-Gitlab-application). Connecting to a version platform for online repository goodness.
+
+1. [Setting up a Github, Bitbucket, Gitlab application](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Setting-up-a-Github,-BitBucket,-Gitlab-application). Connecting to a version platform for online repository goodness. Git service credential will be needed at next step.
+2. [First-time setup (local)](https://github.com/Ohtu-project-Eficode/Amandus/wiki/First-time-setup). After this step, the application can be started just by running `sudo docker-compose up` in the root directory.
+3. It would be wise to [run tests](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Testing) to make sure that everything is working correctly.
 
 ### Starting the application after initial setup
 Run `sudo docker-compose up`.
@@ -15,11 +17,13 @@ Run `sudo docker-compose up`.
 # Other relevant information
 Especially for developers.
 
-[Frontend](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Frontend) - information on running and testing the frontend, and technologies used.
+[Backend](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend,-frontend,-token-service-&-database-information#backend) - information about backend and technologies used.
 
-[Backend](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend) - information on running and testing the backend, and technologies used.
+[Token service](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend,-frontend,-token-service-&-database-information#token-service) - information about token service and technologies used.
 
-[Database](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Database) - information on accessing the local database and migrations.
+[Frontend](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend,-frontend,-token-service-&-database-information#frontend) - information about frontend and technologies used.
+
+[Database](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend,-frontend,-token-service-&-database-information#database) - information on accessing the local database and migrations.
 
 [Future features and Troubleshooting](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Future-features-and-Troubleshooting)
 
