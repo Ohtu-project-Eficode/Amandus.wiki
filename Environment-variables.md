@@ -19,7 +19,7 @@ Create `.env` file for backend e.g. `backend/.env` and fill required values
 - `BB_CB_URL` = Bitbucket App login callback url, defaults to `http://localhost:3000/auth/bitbucket/callback`, **not required for local dev**
 - `DATABASE_URL` = Postgresql connection URL, **not required for local dev with docker**
 - `DATABASE_URL_TEST` = Postgresql connection URL when `NODE_ENV=test`, **required for tests**
-- `TOKEN_SERVICE_URL`= http://tokenservice:3002
+- `TOKEN_SERVICE_URL` = `http://tokenservice:3002`
 
 ### Token service
 
