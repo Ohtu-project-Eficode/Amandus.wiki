@@ -1,3 +1,5 @@
+# Setting environment variables
+
 These values are secret and should not be made public. To obtain git services client ids and secrets please see: [Setting up a Github, BitBucket, Gitlab application](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Setting-up-a-Github,-BitBucket,-Gitlab-application)
 
 ## For local development
@@ -36,4 +38,4 @@ Create `.env` file for token service e.g. `tokenservice/.env` and fill required 
 
 ## For staging / production server
 
-Given you use Docker, fill required values to `docker-compose.server.yml` when setting your server up.
+Given you use Docker, fill required values to `docker-compose.server.yml` when setting up your server.
