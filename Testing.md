@@ -1,3 +1,5 @@
+It is expected that you've got the project up and running. If not, please see [installation guide](https://github.com/Ohtu-project-Eficode/Amandus/wiki/First-time-setup)
+
 # Frontend
 
 Amandus' frontend contains few unit tests which utilize Jest
@@ -5,8 +7,7 @@ Amandus' frontend contains few unit tests which utilize Jest
 ### How to run
 
 1. Go to `frontend/` folder
-2. Run `yarn` to install depencies
-3. Run `yarn test`
+2. Run `yarn test`
 
 # Backend
 
@@ -15,8 +16,7 @@ Backend testing consists of multitude of integration and unit tests
 ### How to run
 
 1. Launch the services with:
-   1. `sudo docker-compose -f docker-compose.test.yml build`
-   2. `sudo docker-compose -f docker-compose.test.yml up`
+   1. `sudo docker-compose -f docker-compose.test.yml up`
 2. With new terminal go to `backend/` folder
 3. Run `yarn test` to run tests
    1. This can be repeated as many times you wish
@@ -43,8 +43,7 @@ Depending on your setup the tests might fail because of the write permission iss
 ### How to run
 
 1. Go to `tokenservice/` folder
-2. Run `yarn` to install depencies
-3. Run `yarn test`
+2. Run `yarn test`
 
 # End to end tests
 
