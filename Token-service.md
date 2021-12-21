@@ -6,6 +6,15 @@ The access tokens are not held in a database, but in a data structure within the
 
 Token service is separated from Amandus backend since the backend is likely to get frequent updates, which leads to frequent resets. If tokens were held in the backend, they would get erased on every reset. Running as an independent service, the tokens are untouched by the backend updates.
 
+## Installation
+Requirements: **Yarn**  
+
+Create a `.env` file in the token service root directory and add required variables (see [Environment variables](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Environment-variables) for more specific directions.).  
+
+- Run `yarn` to install dependencies  
+- Run `yarn dev` to start server in development mode  
+- Server should now be running in `localhost:3002` 
+
 ## API
 General info:
 - path form: `/api/tokens/{user_id}/{service_name}`
@@ -43,13 +52,13 @@ Authorization: Bearer <amandus_token>
 DELETE http://localhost:3002/api/tokens/1/github
 Authorization: Bearer <amandus_token>
 ```
-- removes tokens of a single service (e.g. github) from the user  
+- Removes tokens of a single service (e.g. github) from the user  
 
 **DELETE** user
 ```
 DELETE http://localhost:3002/api/tokens/1
 Authorization: Bearer <amandus_token>
 ```
-- removes all tokens of the user  
+- Removes all tokens of the user  
 
 Requests above are usable in [Visual Studio Code REST client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) as is  after filling the amandus token.
