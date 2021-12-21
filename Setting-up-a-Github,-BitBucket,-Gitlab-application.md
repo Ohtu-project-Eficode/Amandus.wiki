@@ -25,9 +25,23 @@ For local dev, use these values instead:
 5. The application has environment values `GH_CLIENT_ID`, `GH_CLIENT_SECRET` & `GH_CB_URL`. These are the client id, client secret and callback url from your newly created app. The [backend documentation](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Backend) has more information regarding the environment values.
 
 
-# BitBucket
-TBA
+# Bitbucket
+1. Log in to Bitbucket, open your workspace and head over to its settings.  
 
+![Workspace settings direction](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/bb_man_01.png)
+
+2. Click Oauth consumers and **Add consumer**. Add required parameters:
+  - **name**: name of your choice for this consumer
+  - **callback url**: url to handle the callback from authorisation service back to Amandus.
+    - Amandus uses path `http://<domain>/auth/bitbucket/callback` (Change \<domain\> for an address of your own).
+    - For local development use `http://localhost:3000/auth/bitbucket/callback/`.
+  - **permissions**: Amandus needs a read permission to user's account and email, and read / write permission to repositories.  
+ 
+![Oauth consumer parameters](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/bb_man_02.png)
+
+3. Click save and finally copy the acquired **key** and **secret** to your corresponding `BB_CLIENT_ID` (key) and `BB_CLIENT_SECRET` (secret) variables in your .env files in backend and token service.  
+
+![Bitbucket client id and secret](https://github.com/Ohtu-project-Eficode/Amandus/blob/staging/documentation/imgs/bb_man_03.png)
 
 # Gitlab
 
