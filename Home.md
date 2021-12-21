@@ -1,5 +1,3 @@
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
-
 # Manual
 [For now, this link only](https://github.com/Ohtu-project-Eficode/Amandus/wiki/Manual)
 
