@@ -94,6 +94,8 @@ Below is the described database structure
 
 - PostgreSQL
 
+# Architecture
+![amandus architecture](https://github.com/Ohtu-project-Eficode/Amandus/raw/staging/documentation/imgs/architecture.png)
 
 # Additional information
 
